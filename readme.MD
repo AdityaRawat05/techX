@@ -17,7 +17,10 @@ TechX Voyage Simulator is a Streamlit-based tool designed to simulate maritime v
 - **Dynamic Weather Impact:** Calculates voyage effects based on wind, waves, swell, ocean currents, and visibility.  
 - **Route Optimization:** Suggests alternative waypoints to avoid bad weather, reducing overall time and cost.  
 - **Fuel & Cost Estimation:** Computes fuel consumption and voyage cost for each simulation.  
-- **Interactive Map Visualization:** Shows the voyage route, including optimized paths, using Plotly.
+- **Interactive Map Visualization:** Shows the voyage route, including optimized paths, using Plotly.  
+- **API Integration:** Uses multiple weather and marine data APIs to power the simulation:
+  - **OpenWeather API:** Provides real-time weather data and forecasts.  
+  - **Storm Glass API:** Provides marine-specific data such as waves, tides, wind, and ocean currents.  
 
 ---
 
@@ -54,5 +57,3 @@ TechX Voyage Simulator is a Streamlit-based tool designed to simulate maritime v
 4. Set the commanded speed and start date/time.  
 5. Run the **Simulation** or **Route Optimization**.  
 6. Explore the results: voyage duration, fuel cost, dynamic route map, and any weather alerts.
-
-
