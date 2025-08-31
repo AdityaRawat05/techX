@@ -20,7 +20,8 @@ TechX Voyage Simulator is a Streamlit-based tool designed to simulate maritime v
 - **Interactive Map Visualization:** Shows the voyage route, including optimized paths, using Plotly.  
 - **API Integration:** Uses multiple weather and marine data APIs to power the simulation:
   - **OpenWeather API:** Provides real-time weather data and forecasts.  
-  - **Storm Glass API:** Provides marine-specific data such as waves, tides, wind, and ocean currents.  
+  - **Storm Glass API:** Provides marine-specific data such as waves, tides, wind, and ocean currents.
+  - **Open-Meteo API:** Provides detailed weather forecasts including wind, visibility, and ocean conditions.
 
 ---
 
